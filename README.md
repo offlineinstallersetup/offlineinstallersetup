@@ -1,16 +1,20 @@
-## Hi there 👋
+# OfflineInstallerSetup
 
-<!--
-**offlineinstallersetup/offlineinstallersetup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Official-source offline installer links, direct download references, and practical setup resources for Windows, macOS, and Linux.
 
-Here are some ideas to get you started:
+[OfflineInstallerSetup](https://offlineinstallersetup.com/) helps users find official vendor download pages, verified offline installer links where available, and clean setup guidance without bundled junk or misleading mirrors.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Important resources
+
+- [How to verify installer safety](https://offlineinstallersetup.com/resources/verify-installer-safety/)
+- [Offline installer availability reference](https://offlineinstallersetup.com/resources/offline-installer-availability/)
+- [Silent install reference](https://offlineinstallersetup.com/resources/silent-install-reference/)
+
+## What we focus on
+
+- Official publisher sources and trusted release pages
+- Offline installer and standalone setup availability
+- Windows, macOS, and Linux software setup notes
+- Safer download workflows for users and IT teams
+
+Website: https://offlineinstallersetup.com/
